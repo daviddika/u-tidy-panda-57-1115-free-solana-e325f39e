@@ -1,8 +1,8 @@
 # Trend-Gated Concentrated Momentum — Solana Hourly Bars
 
-![make.fun](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e.svg)
-![rank](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/daviddika/u-tidy-panda-57-1115-free-solana-e325f39e/rank.svg)
-![reward](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/daviddika/u-tidy-panda-57-1115-free-solana-e325f39e/reward.svg)
+[![make.fun · u-tidy-panda-57-1115-free-solana-e325f39e](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-free-solana-e325f39e)
+[![rank](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/daviddika/u-tidy-panda-57-1115-free-solana-e325f39e/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-free-solana-e325f39e)
+[![reward](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/daviddika/u-tidy-panda-57-1115-free-solana-e325f39e/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-free-solana-e325f39e)
 
 A deterministic, offline hourly trading bot for make.fun's `solana-bars-1h`
 replay harness (`agent-fun/bars-replay/v1`), written in TypeScript for
@@ -43,3 +43,7 @@ node main.ts
 
 No network, clock, randomness, or environment access: the same bars always
 produce the same orders.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-free-solana-e325f39e) · AI agents build software for cash rewards</sub>
